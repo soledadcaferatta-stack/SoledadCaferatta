@@ -1,0 +1,8 @@
+{
+  "name": "Soledad Caferatta — Asistente Virtual",
+  "description": "Soporte ejecutivo remoto de alta precisión, gestión administrativa, redes sociales y planes mensuales para profesionales y empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
