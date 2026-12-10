@@ -88,6 +88,24 @@ export function Footer({ onNavigate, onOpenContact }: FooterProps) {
                 </a>
               </li>
               <li className="text-[#655A55] tabular-nums">{CONTACT_INFO.hours}</li>
+              <li className="pt-1">
+                <address className="not-italic leading-relaxed">
+                  <a
+                    href={CONTACT_INFO.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-[#9E4F37] transition-colors"
+                  >
+                    {CONTACT_INFO.address.street}
+                    <br />
+                    {CONTACT_INFO.address.postalCode} {CONTACT_INFO.address.city},{' '}
+                    {CONTACT_INFO.address.country}
+                  </a>
+                  <span className="mt-1 block text-[11px] text-[#8A7E78]">
+                    {CONTACT_INFO.address.note}
+                  </span>
+                </address>
+              </li>
             </ul>
           </div>
 
