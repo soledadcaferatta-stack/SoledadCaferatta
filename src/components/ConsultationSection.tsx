@@ -125,6 +125,23 @@ export function ConsultationSection({ preselectedTopic }: ConsultationSectionPro
                   {CONTACT_INFO.hours}
                 </span>
               </div>
+              <div className="flex items-start justify-between gap-6 py-3.5">
+                <span className="text-xs text-[#655A55]">Reuniones presenciales</span>
+                <address className="text-right not-italic">
+                  <a
+                    href={CONTACT_INFO.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-medium text-[#251E1C] hover:text-[#9E4F37] transition-colors"
+                  >
+                    {CONTACT_INFO.address.street}, {CONTACT_INFO.address.postalCode}{' '}
+                    {CONTACT_INFO.address.city}
+                  </a>
+                  <span className="mt-1 block text-[11px] leading-snug text-[#655A55]">
+                    {CONTACT_INFO.address.note}
+                  </span>
+                </address>
+              </div>
             </div>
 
             <div className="flex flex-wrap items-center gap-4 pt-1 text-xs">

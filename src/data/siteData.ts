@@ -57,6 +57,15 @@ export const CONTACT_INFO = {
   phoneDisplay: '+54 9 261 270-6520',
   phoneRaw: '5492612706520',
   hours: 'Lun - Vie · 10:00 a 19:00',
+  address: {
+    street: 'Av. San Martín 973',
+    postalCode: 'M5500EOK',
+    city: 'Mendoza',
+    region: 'Mendoza',
+    country: 'Argentina',
+    note: 'Solo para reuniones presenciales con cita previa. El servicio se brinda 100% online.',
+  },
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Av.+San+Mart%C3%ADn+973%2C+M5500EOK+Mendoza%2C+Argentina',
   instagramUrl: 'https://instagram.com/soledadcaferatta.av',
   linkedinUrl: 'https://www.linkedin.com/in/soledad-asistente-virtual-5317a73a9',
   whatsappDefaultUrl:
